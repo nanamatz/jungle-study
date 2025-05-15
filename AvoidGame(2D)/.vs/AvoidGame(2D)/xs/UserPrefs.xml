@@ -1,0 +1,32 @@
+﻿<Properties StartupConfiguration="{82EB3B08-8D92-4434-2A98-D751D9380904}|">
+  <MonoDevelop.Ide.Workbench ActiveDocument="Assets/Scripts/MovementTransform2D.cs">
+    <Files>
+      <File FileName="Assets/Scripts/MovementRigidbody2D.cs" Line="57" Column="21" />
+      <File FileName="Assets/Scripts/PlayerController.cs" Line="41" Column="43" />
+      <File FileName="Assets/Scripts/Constants.cs" Line="9" Column="1" />
+      <File FileName="Assets/Scripts/MovementTransform2D.cs" Line="14" Column="66" />
+      <File FileName="Assets/Scripts/DestroyByPosition.cs" Line="16" Column="33" />
+      <File FileName="Assets/Scripts/Pattern01.cs" Line="42" Column="1" />
+    </Files>
+    <Pads>
+      <Pad Id="ProjectPad">
+        <State name="__root__">
+          <Node name="AvoidGame(2D)" expanded="True">
+            <Node name="Assets" expanded="True">
+              <Node name="Scripts" expanded="True">
+                <Node name="MovementTransform2D.cs" selected="True" />
+              </Node>
+            </Node>
+          </Node>
+        </State>
+      </Pad>
+    </Pads>
+  </MonoDevelop.Ide.Workbench>
+  <MonoDevelop.Ide.DebuggingService.PinnedWatches />
+  <MonoDevelop.Ide.Workspace ActiveConfiguration="Debug" />
+  <MonoDevelop.Ide.ItemProperties.Assembly-CSharp PreferredExecutionTarget="e96e7ce5-1553-41df-b261-ecc3f6681248" />
+  <MonoDevelop.Ide.DebuggingService.Breakpoints>
+    <BreakpointStore />
+  </MonoDevelop.Ide.DebuggingService.Breakpoints>
+  <MultiItemStartupConfigurations />
+</Properties>
