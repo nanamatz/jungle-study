@@ -1,0 +1,1 @@
+{"name":"Local: 미로_탐색 copy","url":"/Users/kimdong-gyu/Documents/GitHub/jungle-study/미로_탐색 copy.py","tests":[{"id":1749022069243,"input":"4 6\n101111\n101010\n101011\n111011","output":"15"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"/Users/kimdong-gyu/Documents/GitHub/jungle-study/미로_탐색 copy.py","group":"local","local":true}
